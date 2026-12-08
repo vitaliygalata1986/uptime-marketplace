@@ -1,0 +1,13 @@
+{
+  "name": "uptime-toolkit",
+  "version": "0.1.0",
+  "description": "Development workflows for the Uptime App Go backend and Next.js frontend.",
+  "author": "Vitaliy Galata",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Uptime Toolkit",
+    "shortDescription": "Development skills for Uptime App",
+    "longDescription": "Code review, commits, standups, Go and React practices, Playwright verification, and Swaggo API documentation for Uptime App.",
+    "category": "Productivity"
+  }
+}
